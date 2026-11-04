@@ -1039,12 +1039,15 @@
       "mode": "in discussion",
       "found": "2026-10-12",
       "summary": "The geometry's number is about signal, not survival: in Magnus's words, 3f+1 'isn't for fault tolerance. It's the smallest number where divergence carries a strong signal.' v6 already retracts the fault-tolerance claim (K4/A1) and re-justifies three nodes as a design intuition (the smallest count that allows a majority/minority split). Open: does v6's wording carry his point, and is there a precise signal statement worth making? Candidate: among 3f+1 participants with at most f faulty, any agreement of 2f+1 has honest members in the majority. That holds only under comparable answers to the same question, independent errors, and stated message assumptions, which v6's retraction says the essay never specified, so any such statement must not quietly bring back what K4 removed.",
-      "status": "open",
-      "resolved_in": "",
+      "status": "resolved",
+      "resolved_in": "4ae19c482",
       "check": {
         "absent": [],
-        "present": []
-      }
+        "present": [
+          "**Three is the smallest number at which disagreement can be localised.**"
+        ]
+      },
+      "resolved_on": "2026-11-04"
     },
     {
       "id": "M7",
@@ -1126,12 +1129,15 @@
       "mode": "related work, arXiv browse with Magnus",
       "found": "2026-10-18",
       "summary": "Independent empirical support for the paper's lossy-step argument, and for Tilth as auditable alignment control (M7, SO1). Min & Chen, 'Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents', arXiv 2610.20927 (14 Oct 2026; copy at library/papers/min-chen-2610.20927.pdf). In 667 OpenClaw compaction summaries on AppWorld, 3.4% of exact-identifier entries lack a source in environment outputs, but 67.7% of open TODOs and 86.1% of pending user asks do; about four unsupported reasoning entries are written fresh at every boundary. In 29 of 35 traced failures the failing action carries out a specific summary entry. Their survey of 29 compaction prompts finds 21 asking for decisions or next steps, Codex CLI included ('What remains to be done (clear next steps)'). A separate calibrated judge beats the compressor judging itself (answer changes on 2.1% vs 8.6% of entries). Their stated limits match our scope rules: provenance is not correctness (supported 92.2% vs unsupported 90.6% correct), and multi-turn conversations, where earlier user messages are a source, were not evaluated. Use: cite as outside evidence that the unchecked rewrite at the compaction boundary is where agents go wrong, and that separating sourced from compressor-written content is a control, not a nicety. Map onto Tilth carefully: agent-written carry is labelled as the agent's own; memory blocks are keyed with exact-substring quote checks; with ripen off, aged dialogue crosses as pointers with no compressor text. Do not claim Tilth was evaluated on their benchmarks.",
-      "status": "open",
-      "resolved_in": "",
+      "status": "resolved",
+      "resolved_in": "4ae19c482",
       "check": {
         "absent": [],
-        "present": []
-      }
+        "present": [
+          "In 29 of 35 traced failures, the failing action carried out a specific summary entry."
+        ]
+      },
+      "resolved_on": "2026-11-04"
     },
     {
       "id": "M9",
@@ -1161,6 +1167,22 @@
         "absent": [],
         "present": [
           "**The dyad governs within a granted jurisdiction.**"
+        ]
+      },
+      "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "M11",
+      "source": "Magnus Ribsskog",
+      "mode": "conversation",
+      "found": "2026-11-04",
+      "summary": "The paper never said the inspection layer is grounded in human language, which is the property that lets a person inspect it at all, nor that Tilth is the minimum viable instrument built to test H1. Contrast: memory kept verbatim in a model's internal representations is faithful and unreadable.",
+      "status": "resolved",
+      "resolved_in": "4ae19c482",
+      "check": {
+        "absent": [],
+        "present": [
+          "**The record is written in human language, and that is a requirement, not a convenience.**"
         ]
       },
       "resolved_on": "2026-11-04"
