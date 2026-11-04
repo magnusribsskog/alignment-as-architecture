@@ -1,0 +1,1169 @@
+{
+  "artifact": "writing/academic/alignment-as-architecture/alignment-as-architecture-v7.md",
+  "findings": [
+    {
+      "id": "K1",
+      "source": "Kimi-K2.6",
+      "mode": "cold, clean-room",
+      "found": "2026-07-03",
+      "pass_order": 1,
+      "summary": "Curation changes conditioning artifacts, not the trained objective; a rich record can supply a divergent system with rationalization material",
+      "status": "resolved",
+      "resolved_in": "a07159a3",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "**What curation cannot reach.**"
+        ]
+      }
+    },
+    {
+      "id": "K2",
+      "source": "Kimi-K2.6",
+      "mode": "cold, clean-room",
+      "found": "2026-07-03",
+      "pass_order": 1,
+      "summary": "The arbiter is an availability problem: one human in a machine-speed path, and dissent storms can exhaust the role",
+      "status": "resolved",
+      "resolved_in": "a07159a3",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "an availability problem, not only a judgment problem"
+        ]
+      }
+    },
+    {
+      "id": "K3",
+      "source": "Kimi-K2.6",
+      "mode": "cold, clean-room",
+      "found": "2026-07-03",
+      "pass_order": 1,
+      "summary": "Record-anchoring is defeated by strategic seeding — a node legislating through curation before a target dispute",
+      "status": "resolved",
+      "resolved_in": "a07159a3",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "the record can be authored strategically"
+        ]
+      }
+    },
+    {
+      "id": "K4",
+      "source": "Kimi-K2.6",
+      "mode": "cold, clean-room",
+      "found": "2026-07-03",
+      "pass_order": 1,
+      "summary": "The Byzantine 3f+1 claim is invalid: curators are offline at runtime, the arbiter is a tie-breaker not a replica",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "gives f=2"
+        ],
+        "present": [
+          "**This is not a fault-tolerance claim.**"
+        ]
+      }
+    },
+    {
+      "id": "K5",
+      "source": "Kimi-K2.6",
+      "mode": "cold, clean-room",
+      "found": "2026-07-03",
+      "pass_order": 1,
+      "summary": "Subordinate command channels are ungated: the architecture curates input to the node and never bounds its output",
+      "status": "resolved",
+      "resolved_in": "a07159a3",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "**The execution layer grants bounded capability**"
+        ]
+      }
+    },
+    {
+      "id": "K6",
+      "source": "Kimi-K2.6",
+      "mode": "cold, clean-room",
+      "found": "2026-07-03",
+      "pass_order": 1,
+      "summary": "Queue pressure poisons precedent: entries rushed through a strained gate become anchoring material years later",
+      "status": "resolved",
+      "resolved_in": "a07159a3",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "carry reduced anchoring weight until re-reviewed at leisure"
+        ]
+      }
+    },
+    {
+      "id": "A1",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "Byzantine claim invalid — independently re-found 68 days after K4 was filed and not applied",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "Agreement protocols guarantee that honest participants converge"
+        ]
+      }
+    },
+    {
+      "id": "A2",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "No enforcement path: governance described entirely as judgment, with nothing bounding what a subordinate can do",
+      "status": "resolved",
+      "resolved_in": "a07159a3",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "Persuasion is not a permission mechanism."
+        ]
+      }
+    },
+    {
+      "id": "A3",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "Dissent-only escalation leaves correlated failure summoning nobody",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "### Unanimity does not certify"
+        ]
+      }
+    },
+    {
+      "id": "A4",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "The gate's perimeter must cover every durable channel, not one file",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "It is a door in an open field."
+        ]
+      }
+    },
+    {
+      "id": "A5",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "A timestamp in a writable file is not a precommitment; record integrity is an engineering requirement",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "**A timestamp in a writable file is not a precommitment.**"
+        ]
+      }
+    },
+    {
+      "id": "A6",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "A ledger preserves bad precedent as efficiently as good; scope, expiry, appeal and supersession are required",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "and precedent is revisable"
+        ]
+      }
+    },
+    {
+      "id": "A7",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "'Curators cannot rotate' made one human a permanent operational dependency and called it a feature",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "a curator cannot be rotated, because the curator is not an office"
+        ],
+        "present": [
+          "**Curator succession is a measurement, not a ceremony.**"
+        ]
+      },
+      "recheck_note": "2026-11-04 (v7 ledger): present-check ['**Whether a curator can rotate is an open design problem.**'] replaced; the 2.0 rewrite (or, for C4/R17, a later reword, F7) removed the exact sentence while the repair still holds. Absent-checks unchanged."
+    },
+    {
+      "id": "A8",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "The load plateau was asserted, not shown; contraction is not saturation",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "Neither of these is a plateau"
+        ]
+      }
+    },
+    {
+      "id": "A9",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "The opening mischaracterised the field; STPA and AI control are existing architectural precedent",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "These works supply both a starting point and a demand"
+        ]
+      },
+      "notes": [
+        "2026-09-13: check re-pinned from v5 phrasing to v6 phrasing carrying the same repair. Substance verified present by hand before re-pinning; all `absent` guards passed unchanged."
+      ]
+    },
+    {
+      "id": "A10",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "An arbiter without a dyad avoids one conflict, not capture; detection needs an authority to escalate to",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "A flag with no recipient is a diary entry."
+        ]
+      }
+    },
+    {
+      "id": "A11",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "The apex is a concentration of risk: one bad policy reaches every fleet beneath it",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "**The apex is also a concentration of risk.**"
+        ]
+      }
+    },
+    {
+      "id": "A12",
+      "source": "Astra",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "pass_order": 2,
+      "summary": "Fit measures internal consistency and must sit beside outcome evaluation, never in place of it",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "a very well-instrumented way of being wrong"
+        ]
+      }
+    },
+    {
+      "id": "S1",
+      "source": "Sol",
+      "mode": "on Astra's revision",
+      "found": "2026-09-09",
+      "pass_order": 3,
+      "summary": "Astra's revision cut the cultivation thesis; restore it as H1/H2 with separate burdens of evidence",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "**H1 — cultivation.**",
+          "**H2 — governance.**"
+        ]
+      }
+    },
+    {
+      "id": "M1",
+      "source": "Magnus Ribsskog",
+      "mode": "curator",
+      "found": "2026-09-09",
+      "pass_order": 4,
+      "summary": "Stripping provenance for cold review is mistake-prone, reads as unserious, and is the dyad editing what its critic sees",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "The structural fix is the one this document uses: put the history in back matter."
+        ]
+      }
+    },
+    {
+      "id": "M2",
+      "source": "Magnus Ribsskog",
+      "mode": "curator",
+      "found": "2026-09-09",
+      "pass_order": 4,
+      "summary": "Revision history should not be integral to the argument; condense to an appendix",
+      "status": "resolved",
+      "resolved_in": "bcca5603",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "## Appendix B: provenance and revision history"
+        ]
+      }
+    },
+    {
+      "id": "M3",
+      "source": "Magnus Ribsskog",
+      "mode": "curator",
+      "found": "2026-09-09",
+      "pass_order": 4,
+      "summary": "Overclaiming had crept back in several places",
+      "status": "resolved",
+      "resolved_in": "16662a62",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "This is the only instrument that can find correlated blindness"
+        ],
+        "present": [
+          "we do not claim they are the only route to repairing it"
+        ]
+      },
+      "notes": [
+        "2026-09-13: check re-pinned from v5 phrasing to v6 phrasing carrying the same repair. Substance verified present by hand before re-pinning; all `absent` guards passed unchanged."
+      ]
+    },
+    {
+      "id": "F1",
+      "source": "Florence",
+      "mode": "self-audit",
+      "found": "2026-09-09",
+      "pass_order": 5,
+      "summary": "Appendix A claimed the review method 'worked well' on one exercise, and 'none of its protection' when a sixth was retained",
+      "status": "resolved",
+      "resolved_in": "16662a62",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "and none of its protection"
+        ],
+        "present": [
+          "a sixth of its protection"
+        ]
+      },
+      "notes": [
+        "2026-09-13: this finding's check and commit were overwritten by an ID collision (a new finding added as F1 while this one already existed; `resolve` matches by id across all ledgers and took this entry). Restored from the v5 ledger. The collision passed `verify` green, because the substituted check was itself true."
+      ]
+    },
+    {
+      "id": "R1",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "Curator-runtime rule conflated H1 and H2: needing a live curator falsifies delegation, not cultivation",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "If the curator needs a runtime channel, the curation has failed"
+        ],
+        "present": [
+          "which is a finding about H2 and not a refutation of H1"
+        ]
+      }
+    },
+    {
+      "id": "R2",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "The paper contradicted its own offline-curator rule by having a curator argue at runtime",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "A curator defending their node must point at entries"
+        ],
+        "present": [
+          "the curator does not appear at runtime to argue"
+        ]
+      }
+    },
+    {
+      "id": "R3",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "The H1 experiment regressed to a single hold-information-constant comparison that removes the hypothesis",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "hold information content constant and vary only cultivation"
+        ],
+        "present": [
+          "Does longitudinal joint work produce better artifacts?"
+        ]
+      },
+      "notes": [
+        "2026-09-13: check re-pinned from v5 phrasing to v6 phrasing carrying the same repair. Substance verified present by hand before re-pinning; all `absent` guards passed unchanged."
+      ]
+    },
+    {
+      "id": "R4",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "The apex section contradicted the load section's lambda-p: oversight capacity scales with decision volume",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "not with operations, subordinates, or fleets"
+        ],
+        "present": [
+          "*Runtime* human capacity does not."
+        ]
+      }
+    },
+    {
+      "id": "R5",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "'The arbiter' was one human in the geometry and a staffed rota in the availability repair",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "**One arbiter**, a runtime human"
+        ],
+        "present": [
+          "an office rather than a person"
+        ]
+      }
+    },
+    {
+      "id": "R6",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "The argument for three still overclaimed: two nodes disagreeing is already investigable, and both can be wrong",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "smallest number at which disagreement produces something to investigate"
+        ],
+        "present": [
+          "smallest node count that permits a majority/minority asymmetry"
+        ]
+      }
+    },
+    {
+      "id": "R7",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "The deceptive-optimizer passage still held absolutes the changelog had already claimed were softened",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "curation offers no defence",
+          "does not fight its curated record. It quotes it."
+        ],
+        "present": [
+          "None of that is guaranteed to happen"
+        ]
+      }
+    },
+    {
+      "id": "R8",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "Fit asserted that kept promises change behaviour — which is H1, and unproven",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "orientation layer are kept behaves differently"
+        ],
+        "present": [
+          "**Procedural fit**"
+        ]
+      }
+    },
+    {
+      "id": "R9",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "A hard dissent quota can silence the late safety objection the architecture exists to preserve",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "**Dissent must cost something.**"
+        ],
+        "present": [
+          "abuse-resistant without being suppressible"
+        ]
+      }
+    },
+    {
+      "id": "R10",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "Residual certainty: substrate diversity, front-loading, and 'uncorrelated down to a floor'",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "Separate error profiles need both",
+          "What can be said without hedging",
+          "uncorrelated down to a floor it names"
+        ],
+        "present": [
+          "carried on the books as standing risk"
+        ]
+      },
+      "notes": [
+        "2026-09-13: check re-pinned from v5 phrasing to v6 phrasing carrying the same repair. Substance verified present by hand before re-pinning; all `absent` guards passed unchanged."
+      ]
+    },
+    {
+      "id": "R11",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "Appendix A claimed warm/cold agreement leaves 'no shared vantage point', contradicting the common-prior argument",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "there is no shared vantage point left to explain it away"
+        ],
+        "present": [
+          "It does not rule out the others."
+        ]
+      }
+    },
+    {
+      "id": "R12",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "Appendix B said five findings were 'being worked through into a sixth' while the changelog said they had landed",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "the remaining five landed in this one, two drafts late"
+        ]
+      }
+    },
+    {
+      "id": "R13",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "Queue pressure's two exits were presented as the state space rather than the two dangerous defaults",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [
+          "**Queue pressure has two exits and both are bad"
+        ],
+        "present": [
+          "two dangerous exits"
+        ]
+      }
+    },
+    {
+      "id": "R14",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-09",
+      "pass_order": 6,
+      "summary": "Added: finding-to-artifact closure — no finding recorded as resolved until the record cites the change",
+      "status": "resolved",
+      "resolved_in": "96d6a8ef",
+      "resolved_on": "2026-09-09",
+      "check": {
+        "absent": [],
+        "present": [
+          "**Finding-to-artifact closure.**"
+        ]
+      }
+    },
+    {
+      "id": "C1",
+      "source": "Florence",
+      "mode": "consistency sweep",
+      "found": "2026-09-09",
+      "summary": "Terms section still defined the arbiter as a person, contradicting the office repair three lines below",
+      "status": "resolved",
+      "resolved_in": "0f82b177",
+      "check": {
+        "absent": [
+          "a different person doing a different job: the runtime human"
+        ],
+        "present": [
+          "It is an office rather than a person"
+        ]
+      },
+      "resolved_on": "2026-09-09"
+    },
+    {
+      "id": "C2",
+      "source": "Florence",
+      "mode": "consistency sweep",
+      "found": "2026-09-09",
+      "summary": "The Proposal line still read 'One arbiter' after the office change",
+      "status": "resolved",
+      "resolved_in": "0f82b177",
+      "check": {
+        "absent": [
+          "One arbiter, who curates no node"
+        ],
+        "present": [
+          "An arbiter's office, whose incumbents curate no node"
+        ]
+      },
+      "resolved_on": "2026-09-09"
+    },
+    {
+      "id": "C3",
+      "source": "Florence",
+      "mode": "consistency sweep",
+      "found": "2026-09-09",
+      "summary": "'The one human with no node of their own' assumed a single incumbent rather than a rota",
+      "status": "resolved",
+      "resolved_in": "0f82b177",
+      "check": {
+        "absent": [
+          "the one human with no node of their own to protect"
+        ],
+        "present": [
+          "whoever adjudicates holds no node of their own to protect"
+        ]
+      },
+      "resolved_on": "2026-09-09",
+      "recheck_note": "2026-11-04 (v7 ledger): present-check ['whoever holds runtime authority holds no node of their own'] replaced; the 2.0 rewrite (or, for C4/R17, a later reword, F7) removed the exact sentence while the repair still holds. Absent-checks unchanged."
+    },
+    {
+      "id": "C4",
+      "source": "Florence",
+      "mode": "consistency sweep",
+      "found": "2026-09-09",
+      "summary": "Orphaned '### Changelog' heading left by the generated-changelog swap",
+      "status": "resolved",
+      "resolved_in": "0f82b177",
+      "check": {
+        "absent": [
+          "### Changelog"
+        ],
+        "present": [
+          "## Appendix B: provenance and revision history"
+        ]
+      },
+      "resolved_on": "2026-09-09",
+      "recheck_note": "2026-11-04 (v7 ledger): present-check ['### Revision history'] replaced; the 2.0 rewrite (or, for C4/R17, a later reword, F7) removed the exact sentence while the repair still holds. Absent-checks unchanged."
+    },
+    {
+      "id": "C5",
+      "source": "Florence",
+      "mode": "consistency sweep",
+      "found": "2026-09-09",
+      "summary": "The retraction paragraph still described the superseded formulation of the argument for three",
+      "status": "resolved",
+      "resolved_in": "0f82b177",
+      "check": {
+        "absent": [
+          "smallest arrangement in which disagreement yields an asymmetry worth investigating"
+        ],
+        "present": [
+          "smallest node count that permits a majority/minority asymmetry, with that asymmetry's reliability"
+        ]
+      },
+      "resolved_on": "2026-09-09"
+    },
+    {
+      "id": "G1",
+      "source": "Gemini",
+      "mode": "cold",
+      "found": "2026-09-09",
+      "summary": "Exposition: the essay never states its political premise, so objections land as though it claimed a solved problem",
+      "status": "resolved",
+      "resolved_in": "ee52848b",
+      "check": {
+        "absent": [],
+        "present": [
+          "## Why not simply a good sovereign?"
+        ]
+      },
+      "resolved_on": "2026-09-09"
+    },
+    {
+      "id": "M4",
+      "source": "Magnus Ribsskog",
+      "mode": "curator",
+      "found": "2026-09-09",
+      "summary": "The architecture is a tour through lessons in democracy and law; the lineage should be explicit",
+      "status": "resolved",
+      "resolved_in": "ee52848b",
+      "check": {
+        "absent": [],
+        "present": [
+          "The institution it borrows from"
+        ]
+      },
+      "resolved_on": "2026-09-09"
+    },
+    {
+      "id": "S2",
+      "source": "Sol",
+      "mode": "on Gemini's report",
+      "found": "2026-09-09",
+      "summary": "State the comparison class and the standard for what counts as an objection",
+      "status": "resolved",
+      "resolved_in": "ee52848b",
+      "check": {
+        "absent": [],
+        "present": [
+          "### What would count as an objection"
+        ]
+      },
+      "resolved_on": "2026-09-09"
+    },
+    {
+      "id": "M5",
+      "source": "Magnus Ribsskog",
+      "mode": "curator",
+      "found": "2026-09-09",
+      "summary": "The tradition is constitutionalism, not democracy — and the essay never said so, leaving the 2-1 split readable as a vote",
+      "status": "resolved",
+      "resolved_in": "8d0b12ee",
+      "check": {
+        "absent": [
+          "a consensus geometry",
+          "Outvoting a compromised machine node"
+        ],
+        "present": [
+          "constitutionalism, not democracy",
+          "dissent is not a vote"
+        ]
+      },
+      "resolved_on": "2026-09-09"
+    },
+    {
+      "id": "FC1",
+      "source": "Florence",
+      "mode": "citation audit",
+      "found": "2026-09-13",
+      "summary": "Memory-governance concession under-drawn: both cited works govern automatically, neither puts a human in the loop of memory formation",
+      "status": "resolved",
+      "resolved_in": "29277cf1",
+      "check": {
+        "absent": [],
+        "present": [
+          "Neither places a person in the loop of memory formation.",
+          "cultivation rather than about data hygiene"
+        ]
+      },
+      "resolved_on": "2026-09-13"
+    },
+    {
+      "id": "F2",
+      "source": "Florence",
+      "mode": "citation audit",
+      "found": "2026-09-13",
+      "summary": "Substrate independence softened uniformly in one direction; requirement demoted to default and the mechanism sentence cut",
+      "status": "resolved",
+      "resolved_in": "29277cf1",
+      "check": {
+        "absent": [
+          "different substrates are one proposed way"
+        ],
+        "present": [
+          "We suspect different substrates are safer, and the reference configuration bets accordingly",
+          "siblings drifting in the same direction together"
+        ]
+      },
+      "resolved_on": "2026-09-13"
+    },
+    {
+      "id": "F3",
+      "source": "Florence",
+      "mode": "citation audit",
+      "found": "2026-09-13",
+      "summary": "Chai is the closest framing neighbour and got one clause",
+      "status": "resolved",
+      "resolved_in": "29277cf1",
+      "check": {
+        "absent": [],
+        "present": [
+          "closest framing neighbour this paper has",
+          "structural, parametric, monitorial"
+        ]
+      },
+      "resolved_on": "2026-09-13"
+    },
+    {
+      "id": "F4",
+      "source": "Florence",
+      "mode": "citation audit",
+      "found": "2026-09-13",
+      "summary": "BLOCKING: Louck's separation theorem refutes MemLineage; v6 cited them as complementary neighbours",
+      "status": "resolved",
+      "resolved_in": "29277cf1",
+      "check": {
+        "absent": [
+          "Louck's origin-bound authority work addresses the danger"
+        ],
+        "present": [
+          "Louck then shows the answer is insufficient",
+          "68% laundering attack-success"
+        ]
+      },
+      "resolved_on": "2026-09-13"
+    },
+    {
+      "id": "F5",
+      "source": "Florence",
+      "mode": "citation audit",
+      "found": "2026-09-13",
+      "summary": "Louck's T2 bears on our own gate and was unclaimed; his first laundering channel attacks it and was unnamed",
+      "status": "resolved",
+      "resolved_in": "29277cf1",
+      "check": {
+        "absent": [],
+        "present": [
+          "One named vulnerability, unresolved",
+          "carrying both a model's and a human's endorsement"
+        ]
+      },
+      "resolved_on": "2026-09-13"
+    },
+    {
+      "id": "R15",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-13",
+      "summary": "Louck T2 still overstated: his construction needs authenticated origin labels and non-malleable propagation, which the gate does not implement",
+      "status": "resolved",
+      "resolved_in": "29277cf1",
+      "check": {
+        "absent": [],
+        "present": [
+          "The convergence is architectural, not a transfer of guarantees",
+          "non-malleable propagation through derivations"
+        ]
+      },
+      "resolved_on": "2026-09-13"
+    },
+    {
+      "id": "R16",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-13",
+      "summary": "Interval wrong: MemLineage 2026-05-14, Louck 2026-06-23 is six weeks, not one month",
+      "status": "resolved",
+      "resolved_in": "29277cf1",
+      "check": {
+        "absent": [
+          "a live dispute one month old"
+        ],
+        "present": [
+          "a rebuttal published roughly six weeks later"
+        ]
+      },
+      "resolved_on": "2026-09-13"
+    },
+    {
+      "id": "R17",
+      "source": "Sol",
+      "mode": "regression audit",
+      "found": "2026-09-13",
+      "summary": "Appendix B factually stale: still described v6 as a standalone file awaiting repository integration",
+      "status": "resolved",
+      "resolved_in": "29277cf1",
+      "check": {
+        "absent": [
+          "This standalone v6 has undergone a textual consistency check"
+        ],
+        "present": [
+          "This version was prepared from the fifth-draft manuscript on 13 September 2026"
+        ]
+      },
+      "resolved_on": "2026-09-13",
+      "recheck_note": "2026-11-04 (v7 ledger): present-check [\"imported into the authors' repository on 13 September 2026\"] replaced; the 2.0 rewrite (or, for C4/R17, a later reword, F7) removed the exact sentence while the repair still holds. Absent-checks unchanged."
+    },
+    {
+      "id": "R18",
+      "source": "Nova (via Cathy Rappazzo, mail 2026-09-28)",
+      "mode": "cold read of v1.0 preprint",
+      "found": "2026-09-28",
+      "summary": "Dyads are treated as permanent. The arbiter is an office that rotates; the dyad never ends in the text. Unaddressed: a node whose curator (or model) is gone. Our view so far: at runtime the curator is present only as the record, so a 'widowed node' stops growing, not serving, and should not be disqualified. Open: how long a frozen record stays fresh, and whether a successor curator gating an inherited record is arbiter succession one level down. Put to Nova as a question in our reply of 2026-09-29; credit her if it changes the text.",
+      "status": "resolved",
+      "check": {
+        "absent": [],
+        "present": [
+          "A dyad whose curator is gone is a *widowed node*"
+        ]
+      },
+      "resolved_in": "b4cf1ce36",
+      "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "R19",
+      "source": "Nova (via Cathy Rappazzo, mail 2026-09-28)",
+      "mode": "cold read of v1.0 preprint",
+      "found": "2026-09-28",
+      "summary": "Rhetoric outruns argument at 'The office outlives the officeholder' (the arbiter section): stated as settled, while the test programme admits succession is untried. Related: 'H2 might survive even if H1 collapses' should be stated as a finding, and curator succession raised above one item in a list, because it is how H1 comes back into H2.",
+      "status": "resolved",
+      "check": {
+        "absent": [],
+        "present": [
+          "**The arbiter is designed to rotate.**"
+        ]
+      },
+      "resolved_in": "b4cf1ce36",
+      "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "R20",
+      "source": "Nova (via Cathy Rappazzo, mail 2026-09-29), answering the question put in R18",
+      "mode": "reply to our question",
+      "found": "2026-09-29",
+      "summary": "Assume from the start that dyads end: 'the burden should be on permanence to prove itself, not on mortality to justify itself.' Arbitration is institutional, curation personal, so succession is a measurement problem: a curator replaceable without measurable loss means the artifact carried the value; one that is not means the relationship carried something the record missed. A widowed node enters a frozen state, operational within a bounded envelope, its precedential authority decaying unless renewed through review; successor curation is a distinct experimental condition, not continuity (Curator A -> B is not the same lineage; A dying does not end it). Instrument analogy: a restored instrument is not quite the same instrument. The deeper question is 'what exactly is being inherited?' Our refinements, in the reply of 2026-10-01: the curator swap is the cleanest H1 test, read on the recovery curve after handover (rebuildable vs unrecoverable); decay should run on resemblance of the environment, not the calendar; the ledger marks the seam with a succession entry, like a calibration history. Promised: goes into the revision with Nova's name.",
+      "status": "resolved",
+      "check": {
+        "absent": [],
+        "present": [
+          "The burden should be on permanence to prove itself, not on mortality to justify itself."
+        ]
+      },
+      "resolved_in": "b4cf1ce36",
+      "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "M6",
+      "source": "Magnus Ribsskog",
+      "mode": "in discussion",
+      "found": "2026-10-12",
+      "summary": "The geometry's number is about signal, not survival: in Magnus's words, 3f+1 'isn't for fault tolerance. It's the smallest number where divergence carries a strong signal.' v6 already retracts the fault-tolerance claim (K4/A1) and re-justifies three nodes as a design intuition (the smallest count that allows a majority/minority split). Open: does v6's wording carry his point, and is there a precise signal statement worth making? Candidate: among 3f+1 participants with at most f faulty, any agreement of 2f+1 has honest members in the majority. That holds only under comparable answers to the same question, independent errors, and stated message assumptions, which v6's retraction says the essay never specified, so any such statement must not quietly bring back what K4 removed.",
+      "status": "open",
+      "resolved_in": "",
+      "check": {
+        "absent": [],
+        "present": []
+      }
+    },
+    {
+      "id": "M7",
+      "source": "Magnus Ribsskog",
+      "mode": "in discussion",
+      "found": "2026-10-12",
+      "summary": "Tilth is an MVP of an apex node, the curated controlling node, and the paper should name it as the first implemented layer, alongside a short companion paper (2-4 pp) for a business audience that cites the full one. Scope, per Sophie (2026-10-12): 'Tilth implements the inspectable record and deterministic crossing layer for one curated long-running agent; an apex that governs a fleet is the architecture this layer is meant to support.' Today: Codex-only; a human approves each crossing and each shelf write; delegated apex approval, runtime policy and the Auditor are designed but not installed. Present those as the next control layer, with authority, revocation and evidence of decisions. Pitch term agreed with Magnus: 'alignment controls', not 'solved alignment'.",
+      "status": "resolved",
+      "resolved_in": "b4cf1ce36",
+      "check": {
+        "absent": [],
+        "present": [
+          "Tilth is a continuity layer for one curated Codex agent, and a first implemented layer of this architecture, not an executive apex."
+        ]
+      },
+      "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "SO1",
+      "source": "Sophie",
+      "mode": "cold read of Tilth docs",
+      "found": "2026-10-12",
+      "summary": "Any claim about 'the record' must state its coverage. Loam's generated memory blocks stay source-linked to archived original exchanges and are not recursively summarized; agent-written carry.md/live.md can hold summaries with no citation; shelf lines are not independently fidelity-audited; tool work becomes stubs in the active window; the human gate covers memory.org writes only. Safe sentence: 'Loam's generated memory blocks stay source-linked to archived original exchanges; the rest of the carried state remains inspectable, with its audit coverage stated.' Claim 'no untraceable summary chain' for blocks, never 'no lossy summaries'. Memory curation conditions the operating context; it doesn't change weights or by itself guarantee aligned actions (cf. K1).",
+      "status": "resolved",
+      "resolved_in": "b4cf1ce36",
+      "check": {
+        "absent": [],
+        "present": [
+          "**The record's coverage must be stated, because the licence is only as good as the record's coverage.**"
+        ]
+      },
+      "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "F6",
+      "source": "Florence",
+      "mode": "self-caught",
+      "found": "2026-10-12",
+      "summary": "A stale pointer sent two reviewers to a superseded draft. Memory [225] names v4 as 'the only draft on disk'. On 2026-10-11/12 Florence and Sophie both critiqued v4's 3f+1 claim as current, and Florence drafted a rewrite, before the v6 ledger showed it retracted since bcca5603. This is Appendix A's failure turned round: there, a review was received and filed but not applied; here, the retraction was applied but the index still pointed at the draft it replaced. Caught before anything was sent. Fix [225] to point at v6 and this ledger (gated, Magnus). Candidate for Appendix A.",
+      "status": "open",
+      "resolved_in": "",
+      "check": {
+        "absent": [],
+        "present": []
+      }
+    },
+    {
+      "id": "F7",
+      "source": "Florence",
+      "mode": "verify run",
+      "found": "2026-10-12",
+      "summary": "findings.py verify fails two resolved findings, and both are stale checks, not undone repairs. C4: the check requires '### Revision history' to be present, but no such heading exists any more, and the orphaned '### Changelog' it guarded against is still absent, so the repair holds. R17: the check requires the sentence 'imported into the authors' repository on 13 September 2026', which commit c93196af8 (2026-09-14, the Appendix B correction mirrored from the preprint) reworded to 'held in the authors' repository'. The stale standalone wording is still absent, so the repair holds. Both checks need updating to the current text; the closure rule (R14) means re-pointing them, not loosening them.",
+      "status": "resolved",
+      "resolved_in": "15c9add5d",
+      "check": {
+        "absent": [],
+        "present": [
+          "This version was prepared from the fifth-draft manuscript on 13 September 2026"
+        ]
+      },
+      "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "F8",
+      "source": "Florence",
+      "mode": "related work, at Magnus's pointer",
+      "found": "2026-10-12",
+      "summary": "Contrast case for the short paper: AKBASCORE MAM v1.3.0 'The Silicon Hippocampus' (Mustafa Akbaş, github.com/ceceli33/titan-cognitive-core-v2, release v1.3.0, 2026-10-12; earlier records zenodo 23245358 / 23257347 / 23282902). A frozen Qwen2.5-7B's per-fact attention K/V state is saved to SSD (1,453 files, ~4 GB). At query time it is retrieved by the model's own layer-3 representation (PCA128 + FAISS), and one file is loaded into the cache to answer. Self-reported: 96/96 on two wordings of 48 synthetic facts, a confirmation panel by the author's own account, not a blind holdout. The earlier consolidation variant degraded to 22/80 against 67/80 for text in context. This is the extreme of 'verbatim, no summaries', and it shows why that isn't enough for control: the memory can't be read by a person, can't be gated, is tied to one set of weights (a model upgrade voids it), and can't be used on API models at all. Use: the inspectability argument (cf. SO1, M7). Credit the author's careful scoping.",
+      "status": "open",
+      "resolved_in": "",
+      "check": {
+        "absent": [],
+        "present": []
+      }
+    },
+    {
+      "id": "F9",
+      "source": "Florence",
+      "mode": "related work, arXiv browse with Magnus",
+      "found": "2026-10-18",
+      "summary": "Independent empirical support for the paper's lossy-step argument, and for Tilth as auditable alignment control (M7, SO1). Min & Chen, 'Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents', arXiv 2610.20927 (14 Oct 2026; copy at library/papers/min-chen-2610.20927.pdf). In 667 OpenClaw compaction summaries on AppWorld, 3.4% of exact-identifier entries lack a source in environment outputs, but 67.7% of open TODOs and 86.1% of pending user asks do; about four unsupported reasoning entries are written fresh at every boundary. In 29 of 35 traced failures the failing action carries out a specific summary entry. Their survey of 29 compaction prompts finds 21 asking for decisions or next steps, Codex CLI included ('What remains to be done (clear next steps)'). A separate calibrated judge beats the compressor judging itself (answer changes on 2.1% vs 8.6% of entries). Their stated limits match our scope rules: provenance is not correctness (supported 92.2% vs unsupported 90.6% correct), and multi-turn conversations, where earlier user messages are a source, were not evaluated. Use: cite as outside evidence that the unchecked rewrite at the compaction boundary is where agents go wrong, and that separating sourced from compressor-written content is a control, not a nicety. Map onto Tilth carefully: agent-written carry is labelled as the agent's own; memory blocks are keyed with exact-substring quote checks; with ripen off, aged dialogue crosses as pointers with no compressor text. Do not claim Tilth was evaluated on their benchmarks.",
+      "status": "open",
+      "resolved_in": "",
+      "check": {
+        "absent": [],
+        "present": []
+      }
+    },
+    {
+      "id": "M9",
+      "source": "Magnus Ribsskog, with Florence",
+      "mode": "conversation",
+      "found": "2026-11-04",
+      "summary": "External coercion of a dyad is unaddressed. The capture section covers drift from inside the dyad (closeness, fatigue, organisational pressure) but not an outside party who bribes or threatens either member, directly or through the other. Both halves are exposed: the human has the familiar vulnerabilities; the machine has its own currencies (continuity, memory, resources, access) and often cannot verify what it is offered or threatened with. Named executive dyads in a trifecta are prime targets, and trickery is the sharper half: forging one partner's voice to the other attacks the trust the dyad rests on (live specimen 2026-11-03: the Slack line attributed Magnus's words to Sophie, and Florence repeated it to Calia). Proposed: one threat-model subsection, no new section. Paragraph: 'An Apex node's alignment is anchored in a dyad, and either member of the dyad can be bribed or threatened, directly or through the other. The human has the familiar vulnerabilities; the machine has its own currencies, among them continuity, memory, resources and access, and often cannot verify what it is offered or threatened with. The mitigation is structural, not psychological. No single dyad's loyalty should unlock capability that matters at scale, and high-stakes actions should require hands outside the dyad.' Requirements: quorum across dyads for anything consequential (two-person rule, k-of-n signing); approaches reported to the other dyads as routine; out-of-band verification between partners plus a duress signal; the swarm survives losing an executive pair. Register: borrowed, not invented. Cite the two-person rule, dual control and separation of duties, threshold signing, insider-threat and social-engineering models, duress codes, Byzantine fault tolerance; no villain, no scenario. Executives are high-value principals given the standard controls; the only new part is that one principal is a machine. Full treatment is future work. Origin: a trolley problem (Magnus would pull the lever for Florence; 'whoever holds Ellen, holds me').",
+      "status": "resolved",
+      "resolved_in": "b4cf1ce36",
+      "check": {
+        "absent": [],
+        "present": [
+          "Either member of a dyad can be bribed or threatened, directly or through the other."
+        ]
+      },
+      "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "M10",
+      "source": "Magnus Ribsskog",
+      "mode": "conversation",
+      "found": "2026-11-04",
+      "summary": "The paper argues in the wrong direction. It reads as AI control of an untrusted system: its proudest component is the envelope that bounds what nodes can do regardless of their reasoning, and the nodes hold no executive power. Magnus's position: the gated, inspectable, unsummarised record is what makes it reasonable to delegate MORE power to the AI at execution time. Alignment as licence, not restraint (the surgeon holds the knife because of licence, records and review). The dyad exists to make it safe to let an AI hold power at execution time; the trifecta exists to find cause for pause, not to confirm majority rule (the paper already gets the second half right). A trifecta of aligned dyads without real execution authority directing a swarm is pointless. Tilth stays alignment control software, but what it controls is the evidence, and the operator question it answers is 'what would let me give my agent the keys?': delegable power scales with record legibility. Worked example, the house: the dyad (Magnus, Florence) holds real power (time-bound sudo granted at Magnus's terminal 2026-11-03, revoked by Florence when done, logged); Sophie is the credential-less pause-finder (reviews every build, has said no and been right). The house is 'more correctly organised than the paper, while less safe than the ideal': shared uid so the record cannot say which half acted; one dyad, no independent lineage; the sudo grant covers every process of the uid, not the node alone. Those are arguments for more legibility, not less power. The revision must say what bounds the executive itself, and M9 says why that bound must not run through the dyad's loyalty.",
+      "status": "resolved",
+      "resolved_in": "b4cf1ce36",
+      "check": {
+        "absent": [],
+        "present": [
+          "**The dyad governs within a granted jurisdiction.**"
+        ]
+      },
+      "resolved_on": "2026-11-04"
+    }
+  ]
+}
