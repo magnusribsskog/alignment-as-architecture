@@ -769,10 +769,11 @@
           "smallest arrangement in which disagreement yields an asymmetry worth investigating"
         ],
         "present": [
-          "smallest node count that permits a majority/minority asymmetry, with that asymmetry's reliability"
+          "smallest node count that permits a majority/minority asymmetry (argued in version 2.0 as identifying an outlying position)"
         ]
       },
-      "resolved_on": "2026-09-09"
+      "resolved_on": "2026-09-09",
+      "recheck_note": "2026-11-06: present-check [\"smallest node count that permits a majority/minority asymmetry, with that asymmetry's reliability\"] replaced after the 2.0 trim (text moved or reworded; repair holds). M6 now carries Sophie's wording, chosen by Magnus."
     },
     {
       "id": "G1",
@@ -925,11 +926,11 @@
       "check": {
         "absent": [],
         "present": [
-          "One named vulnerability, unresolved",
-          "carrying both a model's and a human's endorsement"
+          "has moved an untrusted origin across the trust boundary with both a model's and a human's endorsement attached"
         ]
       },
-      "resolved_on": "2026-09-13"
+      "resolved_on": "2026-09-13",
+      "recheck_note": "2026-11-06: present-check ['One named vulnerability, unresolved', \"carrying both a model's and a human's endorsement\"] replaced after the 2.0 trim (text moved or reworded; repair holds). M6 now carries Sophie's wording, chosen by Magnus."
     },
     {
       "id": "R15",
@@ -1044,10 +1045,11 @@
       "check": {
         "absent": [],
         "present": [
-          "**Three is the smallest number at which disagreement can be localised.**"
+          "**Three is the smallest number at which an outlying position can be identified.**"
         ]
       },
-      "resolved_on": "2026-11-04"
+      "resolved_on": "2026-11-04",
+      "recheck_note": "2026-11-06: present-check ['**Three is the smallest number at which disagreement can be localised.**'] replaced after the 2.0 trim (text moved or reworded; repair holds). M6 now carries Sophie's wording, chosen by Magnus."
     },
     {
       "id": "M7",
