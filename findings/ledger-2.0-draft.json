@@ -1188,6 +1188,147 @@
         ]
       },
       "resolved_on": "2026-11-04"
+    },
+    {
+      "id": "CR1",
+      "source": "cold review: ChatGPT, Grok, Gemini (convergent)",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Enforcement boundary specified as a requirement, not a mechanism: per-act checks miss compositions of individually permitted acts; no state model, no formal action model, no connection to runtime assurance or capability security.",
+      "status": "resolved",
+      "resolved_in": "2a9e5cbae",
+      "check": {
+        "absent": [],
+        "present": [
+          "The boundary is a research object, not a component this paper supplies."
+        ]
+      },
+      "resolved_on": "2026-11-06"
+    },
+    {
+      "id": "CR2",
+      "source": "cold review: ChatGPT",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Stage 3 'Only then' makes the governance experiment wait on H1, contradicting the claim that H1 and H2 fail independently.",
+      "status": "resolved",
+      "resolved_in": "2a9e5cbae",
+      "check": {
+        "absent": [],
+        "present": [
+          "Stage 3 does not wait for Stage 2 to succeed"
+        ]
+      },
+      "resolved_on": "2026-11-06"
+    },
+    {
+      "id": "CR3",
+      "source": "cold review: ChatGPT (Gemini on automation bias)",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Dual control conflates authentication independence with epistemic independence; co-signature can be authentic and one shared error; no measure of whether the curator's capacity to disagree decays (automation bias).",
+      "status": "resolved",
+      "resolved_in": "2a9e5cbae",
+      "check": {
+        "absent": [],
+        "present": [
+          "Two signatures are not two independent judgments."
+        ]
+      },
+      "resolved_on": "2026-11-06"
+    },
+    {
+      "id": "CR4",
+      "source": "cold review: ChatGPT, Grok",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Baselines omit modern control work and adaptive adversaries who know the protocol; no capability-system baseline; H1 lacks a test for record-supported rationalization and an operational definition of the cultivation treatment.",
+      "status": "resolved",
+      "resolved_in": "2a9e5cbae",
+      "check": {
+        "absent": [],
+        "present": [
+          "Make the adversaries adaptive"
+        ]
+      },
+      "resolved_on": "2026-11-06"
+    },
+    {
+      "id": "CR5",
+      "source": "cold review: ChatGPT",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Readable record treated as evidence: source authenticity, fidelity and truth run together; the gated system selects what reaches the gate, and per-entry audit cannot see selection.",
+      "status": "resolved",
+      "resolved_in": "2a9e5cbae",
+      "check": {
+        "absent": [],
+        "present": [
+          "A readable record is not yet evidence."
+        ]
+      },
+      "resolved_on": "2026-11-06"
+    },
+    {
+      "id": "CR6",
+      "source": "cold review: ChatGPT, Gemini",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Newly named prior work (Simplex/runtime assurance, Parasuraman & Manzey 2010, Hoff & Bashir 2015, adaptive-attack and ControlArena work, AgentCap) must be source-checked and given full references before circulation; AgentCap not yet verified to exist.",
+      "status": "open",
+      "resolved_in": "",
+      "check": {
+        "absent": [],
+        "present": []
+      }
+    },
+    {
+      "id": "CR7",
+      "source": "cold review: ChatGPT",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Arbiter capacity: review-load identity uses averages; needs bursty, heavy-tailed queueing with deadlines and degraded modes, an answer to the pre-authorized-default dilemma, and comparison with a formally constrained emergency controller.",
+      "status": "resolved",
+      "resolved_in": "569de6ff4",
+      "check": {
+        "absent": [],
+        "present": [
+          "A default contains; it does not resolve."
+        ]
+      },
+      "resolved_on": "2026-11-06"
+    },
+    {
+      "id": "CR8",
+      "source": "cold review: ChatGPT",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Number of nodes should be a primary Stage 3 contrast (one+monitor, two, three, larger), measured by complementary hazard discovery net of common-mode failure and human attention, not 'where the budget permits'.",
+      "status": "resolved",
+      "resolved_in": "569de6ff4",
+      "check": {
+        "absent": [],
+        "present": [
+          "The number of nodes is a primary contrast, not a variation."
+        ]
+      },
+      "resolved_on": "2026-11-06"
+    },
+    {
+      "id": "CR9",
+      "source": "cold review: ChatGPT",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Apex concentration: one apex error propagates consistently across fleets; needs local invariants the apex cannot override, an outside route for evidence against central policy, apex-vs-institution adjudication, and a maximum-damage metric.",
+      "status": "resolved",
+      "resolved_in": "157e9a142",
+      "check": {
+        "absent": [],
+        "present": [
+          "**Local invariants the apex cannot override.**"
+        ]
+      },
+      "resolved_on": "2026-11-06"
     }
   ]
 }
