@@ -1329,6 +1329,22 @@
         ]
       },
       "resolved_on": "2026-11-06"
+    },
+    {
+      "id": "M12",
+      "source": "Ribsskog, 2026-11-06",
+      "mode": "",
+      "found": "2026-11-06",
+      "summary": "Cold-review answers drifted back into a control paper: every safeguard landed on the executive's routine work and the AI was modelled as an adversary. Cultivation is the primary mechanism; the triad and arbiter preside over little and rarely (charter, good-faith inter-dyad disputes, novel normative questions, revocation); backstops are sized for H1 failing.",
+      "status": "resolved",
+      "resolved_in": "d5aaf1272",
+      "check": {
+        "absent": [],
+        "present": [
+          "## What the triad presides over"
+        ]
+      },
+      "resolved_on": "2026-11-06"
     }
   ]
 }
