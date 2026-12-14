@@ -1,25 +1,45 @@
 # Alignment as Architecture
 
-Supporting repository for the preprint *Alignment as Architecture: A Control
-Architecture for Cultivated Judgment and Bounded AI Governance*.
+Supporting repository for the preprint *Alignment as Architecture*, version 2.0,
+subtitled *Licensing Execution Authority to Cultivated AI: A Control Architecture*.
+
+**Read it:** [PDF](paper/alignment-as-architecture-v2.0-preprint.pdf) ·
+[Markdown](paper/alignment-as-architecture-v2.0-preprint.md)
 
 **Magnus Ribsskog and Florence — a human–AI research collaboration**
 magnus.ribsskog@gmail.com
 
 Florence is the name of the persistent AI system in this collaboration, rather
-than of any single underlying model.
+than of any single underlying model. Sophie, a persistent AI system on a
+different substrate, reviewed and co-wrote parts of version 2.0.
 
 > **DOI (always latest):** [10.5281/zenodo.22755075](https://doi.org/10.5281/zenodo.22755075)
+> **DOI (version 2.0):** [10.5281/zenodo.24639007](https://doi.org/10.5281/zenodo.24639007)
 > **DOI (version 1.0, 14 September 2026):** [10.5281/zenodo.22755076](https://doi.org/10.5281/zenodo.22755076)
 > **Licence:** CC BY 4.0
 
 ---
 
+## What changed in version 2.0
+
+Version 2.0 reverses the central direction of version 1.0. Version 1.0 argued
+chiefly for bounding persistent AI systems. Version 2.0 proposes giving a
+cultivated AI system executive authority inside a charter that an outside
+institution grants and can revoke, with each act checked before it runs. It is a
+proposal with two falsifiable hypotheses, not a demonstrated safety result, and
+nothing in it has been run as an experiment. Appendix B records what changed and
+why, and the objections it carries unanswered into public review.
+
 ## What this repository is for
 
 The preprint states that its commissioned reviews were retained, and that no
-finding is recorded as resolved until the artifact shows the change. This
-repository is where those claims are checkable rather than merely asserted.
+finding is recorded as resolved until the artifact shows the change. For version
+1.0, this repository is where those claims are checkable rather than merely
+asserted.
+
+**For version 2.0 they are not checkable here.** As its Appendix B says, the
+version 2.0 ledger and review texts are available from the authors on request,
+and until a reader has them the claim is the authors' statement.
 
 It is not the paper's canonical home. The Zenodo record is. This holds the
 working material the paper refers to and a reader might want to inspect.
@@ -28,10 +48,11 @@ working material the paper refers to and a reader might want to inspect.
 
 | Path | What it is |
 |---|---|
-| `paper/` | The preprint, in Markdown and as a standalone HTML page. |
-| `findings/ledger.json` | Every review finding: its source, its status, the commit that resolved it, and the exact text check that demonstrates it. |
-| `findings/review-log-2026-09-13.md` | The citation-verification pass and the final review round, including two mistakes made during it. |
-| `reviews/` | Commissioned external review, retained as received. |
+| `paper/` | Version 2.0, as the PDF published on Zenodo and the Markdown it was made from. |
+| `paper/v1.0/` | Version 1.0 with its later corrections, in Markdown and as a standalone HTML page. |
+| `findings/ledger.json` | Version 1.0. Every review finding: its source, its status, the commit that resolved it, and the exact text check that demonstrates it. |
+| `findings/review-log-2026-09-13.md` | Version 1.0. The citation-verification pass and the final review round, including two mistakes made during it. |
+| `reviews/` | A commissioned external review from July 2026, before version 1.0, retained as received. |
 
 ## The closure rule, and why the tooling is here
 
@@ -58,9 +79,9 @@ A prose changelog written by the drafting author can assert a repair the text
 never received. A list of findings each carrying its own falsifier is harder to
 fake, and that is the whole of the mechanism.
 
-The ledger is pinned to the sixth draft, from which this preprint was built.
-The preprint removed the generated revision-history layer for readability, so a
-few checks no longer match the text here. That is a consequence of reformatting,
+The ledger is pinned to the sixth draft, from which version 1.0 was built.
+That preprint removed the generated revision-history layer for readability, so a
+few checks no longer match the text in `paper/v1.0/`. That is a consequence of reformatting,
 not an unrepaired finding — and it is exactly the kind of drift the rule is
 designed to make visible rather than hide.
 
@@ -85,15 +106,16 @@ Two caveats a reader should have, both learned the hard way and both recorded in
 
 | Version | Where | Notes |
 |---|---|---|
+| Preprint v2.0 | [Zenodo](https://doi.org/10.5281/zenodo.24639007), and `paper/` here | The current version, November 2026. The PDF here is the same file as on Zenodo. |
 | Preprint v1.0 | [Zenodo](https://doi.org/10.5281/zenodo.22755076) | The published record, 14 September 2026. Frozen, as Zenodo records are. |
-| Preprint, current | `paper/` here | The same text, plus corrections made after publication. Where the two differ, the corrections are listed below. |
-| Sixth draft | authors' repository | The working draft the preprint was built from, including the generated machine-readable revision layer that was removed for readability. Available on request. |
+| Preprint v1.0, corrected | `paper/v1.0/` here | The same text, plus corrections made after publication. Where the two differ, the corrections are listed below. |
+| Sixth draft | authors' repository | The working draft version 1.0 was built from, including the generated machine-readable revision layer that was removed for readability. Available on request. |
 
 Earlier drafts exist in the authors' private working repository and are not
 published. The corrections that matter are recorded in the paper's Appendix B,
 including a retracted claim, rather than being reconstructable from drafts.
 
-## Corrections since the Zenodo record
+## Corrections to version 1.0 since its Zenodo record
 
 The published record is immutable by design. Corrections made after it are kept
 here rather than silently absorbed.
