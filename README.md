@@ -1,5 +1,11 @@
 # Alignment as Architecture
 
+Can years of working with one human partner prepare a persistent AI system to
+hold executive authority, under a charter that people can revoke? This paper
+proposes an architecture for asking that, and experiments that could answer no.
+It calls such a system *cultivated*: its long-term memory is shaped by a named
+person, who reviews each entry before it is kept.
+
 Supporting repository for the preprint *Alignment as Architecture*, version 2.0,
 subtitled *Licensing Execution Authority to Cultivated AI: A Control Architecture*.
 
@@ -34,8 +40,9 @@ why, and the objections it carries unanswered into public review.
 
 The preprint states that its commissioned reviews were retained, and that no
 finding is recorded as resolved until the artifact shows the change. For version
-1.0, this repository is where those claims are checkable rather than merely
-asserted.
+1.0, a reader can check part of that here: each finding in the ledger names the
+words in the paper that show the repair. The commits it names are in the authors'
+private repository, and of the reviews only one is published here.
 
 **For version 2.0 they are not checkable here.** As its Appendix B says, the
 version 2.0 ledger and review texts are available from the authors on request,
@@ -43,6 +50,9 @@ and until a reader has them the claim is the authors' statement.
 
 It is not the paper's canonical home. The Zenodo record is. This holds the
 working material the paper refers to and a reader might want to inspect.
+
+The paper's own instrument, the software that keeps such a memory, is
+[Tilth](https://github.com/magnusribsskog/tilth), which is public.
 
 ## Layout
 
@@ -73,7 +83,8 @@ it would be theatre rather than evidence. What is published is the thing it
 operates on. `findings/ledger.json` lists every finding, who raised it, whether
 it was resolved, in which commit, and the literal string in the text that
 demonstrates the repair. A reader who wants to check a claim can search the
-paper for that string.
+paper for that string. Of the names under `source`, Astra and Sol are two OpenAI
+model instances, and Kimi-K2.6 and Gemini are other companies' models.
 
 A prose changelog written by the drafting author can assert a repair the text
 never received. A list of findings each carrying its own falsifier is harder to
