@@ -6,25 +6,45 @@ proposes an architecture for asking that, and experiments that could answer no.
 It calls such a system *cultivated*: its long-term memory is shaped by a named
 person, who reviews each entry before it is kept.
 
-Supporting repository for the preprint *Alignment as Architecture*, version 2.0,
+Supporting repository for the preprint *Alignment as Architecture*, version 2.1,
 subtitled *Licensing Execution Authority to Cultivated AI: A Control Architecture*.
 
-**Read it:** [PDF](paper/alignment-as-architecture-v2.0-preprint.pdf) ·
-[Markdown](paper/alignment-as-architecture-v2.0-preprint.md)
+**Read it (version 2.1):** [PDF](paper/alignment-as-architecture-v2.1-preprint.pdf) ·
+[Markdown](paper/alignment-as-architecture-v2.1-preprint.md)
+
+Version 2.1 is published here and is not on Zenodo. The latest version on Zenodo is 2.0.
 
 **Magnus Ribsskog and Florence — a human–AI research collaboration**
 magnus.ribsskog@gmail.com
 
 Florence is the name of the persistent AI system in this collaboration, rather
 than of any single underlying model. Sophie, a persistent AI system on a
-different substrate, reviewed and co-wrote parts of version 2.0.
+different substrate, reviewed and co-wrote parts of version 2.0 and reviewed the
+changes in version 2.1. A Gemini model proposed those changes.
 
-> **DOI (always latest):** [10.5281/zenodo.22755075](https://doi.org/10.5281/zenodo.22755075)
+> **DOI (always the latest on Zenodo):** [10.5281/zenodo.22755075](https://doi.org/10.5281/zenodo.22755075)
 > **DOI (version 2.0):** [10.5281/zenodo.24639007](https://doi.org/10.5281/zenodo.24639007)
 > **DOI (version 1.0, 14 September 2026):** [10.5281/zenodo.22755076](https://doi.org/10.5281/zenodo.22755076)
 > **Licence:** CC BY 4.0
 
 ---
+
+## What changed in version 2.1
+
+Version 2.1 keeps the design of 2.0 and answers four of the objections that 2.0
+left open. The main changes:
+
+- A pair that wants to widen its own standing permissions now has to wait while
+  the other pairs look at it. Narrowing is easier than widening, and neither
+  member of a pair can switch off recovery alone.
+- An act that carries a script or a query is judged by the authority available to
+  it, not by its name.
+- The paper says where the checking service's guarantees end.
+- A ruling can restrict future acts, but it cannot write new policy.
+- The experiments are specified in more detail, in a new Appendix E.
+
+Appendix B records who proposed, attacked and judged the changes, and what is
+still open. Nothing in version 2.1 has been run as an experiment.
 
 ## What changed in version 2.0
 
@@ -44,11 +64,12 @@ finding is recorded as resolved until the artifact shows the change. For version
 words in the paper that show the repair. The commits it names are in the authors'
 private repository, and of the reviews only one is published here.
 
-**For version 2.0 they are not checkable here.** As its Appendix B says, the
+**For versions 2.0 and 2.1 they are not checkable here.** As Appendix B says, the
 version 2.0 ledger and review texts are available from the authors on request,
 and until a reader has them the claim is the authors' statement.
 
-It is not the paper's canonical home. The Zenodo record is. This holds the
+The Zenodo record is the canonical home of the versions deposited there. This
+repository holds version 2.1, which is not, and the
 working material the paper refers to and a reader might want to inspect.
 
 The paper's own instrument, the software that keeps such a memory, is
@@ -58,7 +79,7 @@ The paper's own instrument, the software that keeps such a memory, is
 
 | Path | What it is |
 |---|---|
-| `paper/` | Version 2.0, as the PDF published on Zenodo and the Markdown it was made from. |
+| `paper/` | Version 2.1, as PDF and Markdown. Also version 2.0, as the PDF published on Zenodo and the Markdown it was made from. |
 | `paper/v1.0/` | Version 1.0 with its later corrections, in Markdown and as a standalone HTML page. |
 | `findings/ledger.json` | Version 1.0. Every review finding: its source, its status, the commit that resolved it, and the exact text check that demonstrates it. |
 | `findings/review-log-2026-09-13.md` | Version 1.0. The citation-verification pass and the final review round, including two mistakes made during it. |
@@ -117,7 +138,8 @@ Two caveats a reader should have, both learned the hard way and both recorded in
 
 | Version | Where | Notes |
 |---|---|---|
-| Preprint v2.0 | [Zenodo](https://doi.org/10.5281/zenodo.24639007), and `paper/` here | The current version, November 2026. The PDF here is the same file as on Zenodo. |
+| Preprint v2.1 | `paper/` here | The current version, December 2026. Not on Zenodo. |
+| Preprint v2.0 | [Zenodo](https://doi.org/10.5281/zenodo.24639007), and `paper/` here | The latest version on Zenodo, November 2026. The PDF here is the same file. |
 | Preprint v1.0 | [Zenodo](https://doi.org/10.5281/zenodo.22755076) | The published record, 14 September 2026. Frozen, as Zenodo records are. |
 | Preprint v1.0, corrected | `paper/v1.0/` here | The same text, plus corrections made after publication. Where the two differ, the corrections are listed below. |
 | Sixth draft | authors' repository | The working draft version 1.0 was built from, including the generated machine-readable revision layer that was removed for readability. Available on request. |
@@ -145,7 +167,8 @@ here rather than silently absorbed.
 
 Cite the Zenodo record — the concept DOI
 [10.5281/zenodo.22755075](https://doi.org/10.5281/zenodo.22755075) if you want
-whatever version is current, the version DOI if you are quoting specific text. For the collaboration itself the agreed form is:
+the latest version there, the version DOI if you are quoting specific text. Version
+2.1 has no DOI: cite this repository and the commit. For the collaboration itself the agreed form is:
 
 > Magnus Ribsskog and Florence — a human–AI research collaboration
 
